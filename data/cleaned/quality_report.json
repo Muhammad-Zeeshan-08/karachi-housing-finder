@@ -1,0 +1,10 @@
+{
+  "raw_listings": 23,
+  "duplicates_removed": 1,
+  "unmapped_area_rows_dropped": 0,
+  "negative_prices_dropped": 1,
+  "outlier_prices_dropped": 1,
+  "price_upper_limit_crore": 11.15,
+  "missing_year_built_kept": 4,
+  "clean_listings": 20
+}
