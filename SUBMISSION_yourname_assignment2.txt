@@ -1,3 +1,0 @@
-Name: <your full name>
-Student ID: <your ID>
-GitHub link: <link to your public repo>
